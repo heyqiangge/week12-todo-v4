@@ -55,3 +55,4 @@ body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
 
 .empty { opacity: .6; text-align: center; margin-top: 20px; }
 .hint { opacity: .6; font-size: 13px; margin-top: 24px; text-align: center; }
+nav a { color: inherit; text-decoration: none; margin-left: 12px; } nav a.active { font-weight: 700; text-decoration: underline; }
